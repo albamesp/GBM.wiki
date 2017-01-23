@@ -9,7 +9,46 @@ Work Package 4 main goal is obtaining spatially distributed land ice mass balanc
 ## Envisat
 Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (Toulouse). 
 
+### Antarctica data
+The original dataset comes as a Matlab file (Envisat_AIS.mat) 
+processout(:,1)= x coordinate in km in stereographic polar projection (EPSG 3031 http://nsidc.org/data/atlas/epsg_3031.html)
+
+processout(:,2)= y coordinate in km
+
+processout(:,3)= mean elevation, m
+
+processout(:,4)= dh/dt, m/year
+
+processout(:,5)= slope in x direction, m/km
+
+processout(:,6)= slope in y direction, m/km
+
+processout(:,7)= number of raw measurements used
+
+processout(:,8)= variance of the raw elevations
+
+processout(:,9)= variance of the residuals
+
+processout(:,10)=track number (from 1 to 1002)
+
+"resretrend" contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. I also provide the dates for each point in "datesapprox" which I reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
+
+"numres" contains for each cycle, at each location, the number of raw measurements that where used for the fit.
+
+"stdestim" contains an estimation of the stdandard deviation of the fitted parameters, as given by the lscov matlab function.
+
+stdestim(:,1)= std of elevation, m
+
+stdestim(:,2)= std of x slope, m/km
+
+stdestim(:,3)= std of y slope, m/km
+
+stdestim(:,4)= std dh/dt, m/year
+
+
 ### Greeland data
+The original dataset comes as a Matlab file (Greenland_relocated.mat). I estimated the dates and stored them in approxdates.mat. 
+
 Time series relocated to the point of closest approach using the GIMP 90 m DEM (variables relocx, relocy)
 For all variables, one line equals one position, the line number is the index.
  
