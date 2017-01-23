@@ -13,7 +13,7 @@ Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (T
 Time series relocated to the point of closest approach using the GIMP 90 m DEM (variables relocx, relocy)
 For all variables, one line equals one position, the line number is the index.
  
-Variable **stocknvgro **contains the main output from the processing, here, it's mostly columns 1 to 4, possibly 5,6 and 10 that will be of interest to you. The content are the following :
+Variable **_stocknvgro_** contains the main output from the processing, here, it's mostly columns 1 to 4, possibly 5,6 and 10 that will be of interest to you. The content are the following :
 
 Xmean         1 x-coordinate in km, before relocation
 
@@ -53,7 +53,7 @@ numTrack     18 Envisat track number
 
 following columns (19 to 21) where intended for storage of other variables not used in the processing I did for Greenland.
 
-**stockstdnvgro **contains the formal error estimates (from the least square fit). Number seven is the most interesting for you : error estimtate on the dh/dt. Contents of the columns are as follow : (uncertainty on ...)
+**_stockstdnvgro_** contains the formal error estimates (from the least square fit). Number seven is the most interesting for you : error estimtate on the dh/dt. Contents of the columns are as follow : (uncertainty on ...)
 1: mean altitude 
 
 2: mean x-slope
@@ -74,7 +74,7 @@ following columns (19 to 21) where intended for storage of other variables not u
 
 10: leading edge width correction
 
-And finally, **stockresretrendnvgro **contains the time series. The time series are the residuals from the least square fit to which I re-added the temporal trend (hence the name "retrend"). This makes them times series corrected of topography variation (second order, including curvature) and radiometric effects (BSC, TES and LEW). Each of the 85 columns contain the data for one Envisat cycle, from cycle 9 to 93. **approxdates** contains the approximate dates (within one half-orbit, i.e. better than 1h) estimated from the cycle number and the track number. Knowing that cycle 9 started on August 27, 2002, that each cycle lasts exactly 35 days and that there are 1002 half-orbits per cycle, the date in days from 27/08/2002 is then 35 * (cyclenumber - 9) + 35/1002*tracknumber.
+And finally, **_stockresretrendnvgro_** contains the time series. The time series are the residuals from the least square fit to which I re-added the temporal trend (hence the name "retrend"). This makes them times series corrected of topography variation (second order, including curvature) and radiometric effects (BSC, TES and LEW). Each of the 85 columns contain the data for one Envisat cycle, from cycle 9 to 93. **_approxdates_** contains the approximate dates (within one half-orbit, i.e. better than 1h) estimated from the cycle number and the track number. Knowing that cycle 9 started on August 27, 2002, that each cycle lasts exactly 35 days and that there are 1002 half-orbits per cycle, the date in days from 27/08/2002 is then 35 * (cyclenumber - 9) + 35/1002*tracknumber.
 
 ## Cryosat2
 
