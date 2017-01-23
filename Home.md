@@ -11,6 +11,7 @@ Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (T
 
 ### Antarctica data
 The original dataset comes as a Matlab file (Envisat_AIS.mat) 
+
 processout(:,1)= x coordinate in km in stereographic polar projection (EPSG 3031 http://nsidc.org/data/atlas/epsg_3031.html)
 
 processout(:,2)= y coordinate in km
