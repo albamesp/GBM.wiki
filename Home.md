@@ -32,11 +32,11 @@ processout(:,9)= variance of the residuals
 
 processout(:,10)=track number (from 1 to 1002)
 
-"resretrend" contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. I also provide the dates for each point in "datesapprox" which I reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
+**_resretrend_** contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. I also provide the dates for each point in "datesapprox" which I reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
 
-"numres" contains for each cycle, at each location, the number of raw measurements that where used for the fit.
+**_numres_** contains for each cycle, at each location, the number of raw measurements that where used for the fit.
 
-"stdestim" contains an estimation of the stdandard deviation of the fitted parameters, as given by the lscov matlab function.
+**_stdestim_** contains an estimation of the stdandard deviation of the fitted parameters, as given by the lscov matlab function.
 
 stdestim(:,1)= std of elevation, m
 
