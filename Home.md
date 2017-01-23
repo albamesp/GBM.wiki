@@ -55,21 +55,17 @@ For all variables, one line equals one position, the line number is the index.
  
 Variable **_stocknvgro_** contains the main output from the processing, here, it's mostly columns 1 to 4, possibly 5,6 and 10 that will be of interest to you. The content are the following :
 
-Xmean         1 x-coordinate in km, before relocation
+1 Xmean         x-coordinate in km, before relocation
 
-Ymean         2 y-coordinate
+2 Ymean         y-coordinate
 
-alti_mean     3 mean altitude
+3 alti_mean     mean altitude
 
-dh/dt         4 elevation trend
+4 dh/dt         elevation trend
 
-penXtot       5 slope in the X direction (from fit, m/km)
+17 varfin       variance of the elevation within the selected points at the end of the process
 
-penYtot       6 slope in the Y direction (from fit, m/km)
-
-varfin        17 variance of the elevation within the selected points at the end of the process
-
-numTrack     18 Envisat track number
+18 numTrack     Envisat track number
 
 following columns (19 to 21) where intended for storage of other variables not used in the processing I did for Greenland.
 
