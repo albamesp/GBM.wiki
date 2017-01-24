@@ -18,7 +18,7 @@
        
          ## release 34 NSIDC  
           - data version:  release 34 level 2 NSIDC (includes C-G correction)
-          - temporal coverage:  Feb 2003 - Oct 2009
+          - temporal coverage:  02/2003 - 10/2009
           - spatial coverage:  global
           - contact person:   
           - Software developed:  
@@ -26,15 +26,15 @@
 
 - #Envisat 
           - data version: XXX  elevation and time series of elevation changes
-          - temporal coverage: 2002.7 - 2010
+          - temporal coverage: 09/2002 - 10/2010
           - spatial coverage: AIS and GRIS 
           - contact person:  Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
           - Software developed: Software to estimate annual trends 
           - products derived: annual trends of elevation changes 
 
 - #Cryosat2
-          - data version:    
-          - temporal coverage: 2010-2013 
+          - data version: TFRMA filter   
+          - temporal coverage: 07/2010 - 06/2015
           - spatial coverage: AIS 
           - contact person: Veit Helm and Bert Wouters  
           - Software developed:  
