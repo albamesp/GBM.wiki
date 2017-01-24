@@ -50,16 +50,16 @@
           - products derived: 
 
           ## RL02v13
-          - data version: RL01  
-          - temporal coverage: 2003-2009 
+          - data version: RL02v13
+          - temporal coverage: 2003-2013 
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
           - products derived: 
 
           ## RL02v15
-          - data version: RL01  
-          - temporal coverage: 2003-2009 
+          - data version: RL02v15
+          - temporal coverage: 2003-2015 
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
