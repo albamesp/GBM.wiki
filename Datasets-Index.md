@@ -1,12 +1,12 @@
 - #ICESat 
-         - release 33 from NSIDC  
+         ##release 33 from NSIDC  
          - temporal coverage:
          - spatial coverage: global
          
          Software to calculate dh/dt and estimate annual trends
          + applies Centroid-Gaussian correction + ICB correction
 
-         - release 34 NSIDC (it includes C-G correction)
+         ##release 34 NSIDC (it includes C-G correction)
          - temporal coverage:
          - spatial coverage: global
 
@@ -21,15 +21,15 @@
 
 - #GRACE   
           - from Scott Luthcke Goddard space flight center
-          - ##RL01
+          ##RL01
           - temporal coverage: 2003-2009
           - spatial coverage: AIS  
 
-          - #RL02v13
+          ##RL02v13
           - temporal coverage: 2003-2013  
           - spatial coverage: AIS 
 
-          - ##RL02v15
+          ##RL02v15
           - temporal coverage: 2003 - 2013
           - spatial coverage: AIS 
  
