@@ -1,6 +1,6 @@
 - #ICESat 
          ## release 33 from NSIDC  
-         - temporal coverage:
+         - temporal coverage: 2003 - 2009
          - spatial coverage: global
          
          Software to calculate dh/dt and estimate annual trends
@@ -13,11 +13,17 @@
 
 - #Envisat 
           - from Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
-          - temporal coverage:
+          - temporal coverage: 2002.7 - 2010
           - spatial coverage: AIS and GRIS 
           - elevation and time series of elevation changes
 
           Software to estimate annual trends 
+
+- #Cryosat2
+          - from Veit Helm
+          - temporal coverage: 2010 - 2013
+          - spatial coverage: AIS  
+          - dhdt from Bert
 
 - #GRACE   
           - from Scott Luthcke Goddard space flight center
