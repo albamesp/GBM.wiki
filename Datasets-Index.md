@@ -45,13 +45,14 @@
 
 - #GIA model outputs 
           - spatial coverage: AIS  
-          - Riva 2009
-          - AGE1b
-          - Gunter 2013
-          - IJ05
-          - W12 and W12a
+          - Riva 2009 (contact: Riccardo Riva)
+          - AGE1b (contact: Ingo Sasgen)
+          - Regina (contact: Ingo Sasgen)
+          - Gunter 2013 (contact: Brian Gunter)
+          - IJ05 (contact: Erik Ivins)
+          - W12 and W12a (contact: Pippa Whitehouse)
           - A 2013
-          - ICE6G
+          - ICE-6G_C (VM5a)revised version (contact: D. Peltier)
 
 - #Elastic - model from D. Melini
 
