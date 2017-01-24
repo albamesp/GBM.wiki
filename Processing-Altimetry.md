@@ -29,11 +29,10 @@ Variable **_stocknvgro_** contains the main outputs from the processing (similar
 
 ###**Software**:
 
-- There are two **matlab **files called writeout_envitimes.m and writeout_envivars.m that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
+There are two **matlab **files called writeout_envitimes.m and writeout_envivars.m that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
 
 These are then read into IDL with the script regina_envisat_trends_mit_quadrat_full_mod.pro.
-This is a script I have used for different projects so for the RATES annual files, you want to set the following flags:
-We want a 3-year moving window for RATES:
+This is a script I have used for different projects. To estimate annual trends from a 3-year moving window:
 
 RATES_3ways =1; RATES=0; REGINA=0
 
@@ -43,7 +42,7 @@ One K or 10 K resolution: oneK=0; tenK=1
 
 New output  format : oldout =0; newout=1
 
-Calculate trends (can be switched off to save time if you just want to write out a new file): calctrend=1
+Calculate trends: calctrend=1
 
 
 
