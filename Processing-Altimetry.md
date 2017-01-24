@@ -9,7 +9,7 @@ The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce 
 
 **_processout_** contains x y coordinates in km in stereographic polar projection, mean elevation (m),  dh/dt (m/year), slope in x and y directions (m/km), variance of elevation and residual and track numbers.
 
-**_resretrend_** contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. I also provide the dates for each point in "datesapprox" which I reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
+**_resretrend_** contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. Also provided are the dates for each point in "datesapprox" which are reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
 
 **_numres_** contains for each cycle, at each location, the number of raw measurements that where used for the fit.
 
@@ -25,7 +25,7 @@ Variable **_stocknvgro_** contains the main outputs from the processing (similar
 
 **_stockstdnvgro_** contains the formal error estimates (from the least square fit). 
 
-**_stockresretrendnvgro_** contains the time series. The time series are the residuals from the least square fit to which I re-added the temporal trend (hence the name "retrend"). This makes them times series corrected of topography variation (second order, including curvature) and radiometric effects (BSC, TES and LEW). Each of the 85 columns contain the data for one Envisat cycle, from cycle 9 to 93. **_approxdates_** contains the approximate dates (within one half-orbit, i.e. better than 1h) estimated from the cycle number and the track number. Knowing that cycle 9 started on August 27, 2002, that each cycle lasts exactly 35 days and that there are 1002 half-orbits per cycle, the date in days from 27/08/2002 is then 35 * (cyclenumber - 9) + 35/1002*tracknumber.
+**_stockresretrendnvgro_** contains the time series. The time series are the residuals from the least square fit to which  the temporal trend is re-added (hence the name "retrend"). This makes them times series corrected of topography variation (second order, including curvature) and radiometric effects (BSC, TES and LEW). Each of the 85 columns contain the data for one Envisat cycle, from cycle 9 to 93. **_approxdates_** contains the approximate dates (within one half-orbit, i.e. better than 1h) estimated from the cycle number and the track number. Knowing that cycle 9 started on August 27, 2002, that each cycle lasts exactly 35 days and that there are 1002 half-orbits per cycle, the date in days from 27/08/2002 is then 35 * (cyclenumber - 9) + 35/1002*tracknumber.
 
 ###**Software**:
 
