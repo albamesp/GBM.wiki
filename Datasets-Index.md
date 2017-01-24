@@ -1,4 +1,5 @@
-- #ICESat - release 33 from NSIDC  
+- #ICESat 
+         - release 33 from NSIDC  
          - temporal coverage:
          - spatial coverage: global
          
@@ -10,14 +11,16 @@
          - spatial coverage: global
 
 
-- #Envisat - from Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
+- #Envisat 
+          - from Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
           - temporal coverage:
           - spatial coverage: AIS and GRIS 
           - elevation and time series of elevation changes
 
           Software to estimate annual trends 
 
-- #GRACE   - from Scott Luthcke Goddard space flight center
+- #GRACE   
+          - from Scott Luthcke Goddard space flight center
           - ##RL01
           - temporal coverage: 2003-2009
           - spatial coverage: AIS  
@@ -32,7 +35,8 @@
  
          Software to estimate annual trends
 
-- #RACMO   - from IMAU Melchior van Wessem and Michiel van der Brooke
+- #RACMO   
+          - from IMAU Melchior van Wessem and Michiel van der Brooke
           - versions RACMO2.3 and RACMO2.4  
           - temporal coverage: 1979-2013
           - spatial coverage: AIS  
