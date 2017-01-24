@@ -1,45 +1,70 @@
+          - data version:   
+          - temporal coverage:  
+          - spatial coverage:  
+          - contact person:   
+          - Software developed:  
+          - products derived:  
+
 - #ICESat 
          ## release 33 from NSIDC  
-         - temporal coverage: 2003 - 2009
-         - spatial coverage: global
+          - data version:  release 33 Level 2 NSIDC  
+          - temporal coverage:  Feb 2003 - Oct 2009
+          - spatial coverage:  global
+          - contact person:   
+          - Software developed: software calculate dh/dt and estimate annual trends (based on 3-yr moving window) + applies Centroid-Gaussian correction + ICB correction
+          - products derived: annual dhdts
          
-         Software to calculate dh/dt and estimate annual trends
-         + applies Centroid-Gaussian correction + ICB correction
-
-         ## release 34 NSIDC (it includes C-G correction)
-         - temporal coverage:
-         - spatial coverage: global
-
+       
+         ## release 34 NSIDC  
+          - data version:  release 34 level 2 NSIDC (includes C-G correction)
+          - temporal coverage:  Feb 2003 - Oct 2009
+          - spatial coverage:  global
+          - contact person:   
+          - Software developed:  
+          - products derived:  
 
 - #Envisat 
-          - from Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
+          - data version: XXX  elevation and time series of elevation changes
           - temporal coverage: 2002.7 - 2010
           - spatial coverage: AIS and GRIS 
-          - elevation and time series of elevation changes
-
-          Software to estimate annual trends 
+          - contact person:  Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
+          - Software developed: Software to estimate annual trends 
+          - products derived: annual trends of elevation changes 
 
 - #Cryosat2
-          - from Veit Helm
-          - temporal coverage: 2010 - 2013
-          - spatial coverage: AIS  
-          - dhdt from Bert
+          - data version:    
+          - temporal coverage: 2010-2013 
+          - spatial coverage: AIS 
+          - contact person: Veit Helm and Bert Wouters  
+          - Software developed:  
+          - products derived: 
 
 - #GRACE   
-          - from Scott Luthcke Goddard space flight center
           ## RL01
-          - temporal coverage: 2003-2009
-          - spatial coverage: AIS  
+          - data version: RL01  
+          - temporal coverage: 2003-2009 
+          - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
 
           ## RL02v13
-          - temporal coverage: 2003-2013  
+          - data version: RL01  
+          - temporal coverage: 2003-2009 
           - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
 
           ## RL02v15
-          - temporal coverage: 2003 - 2013
+          - data version: RL01  
+          - temporal coverage: 2003-2009 
           - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
  
-         Software to estimate annual trends
+     
 
 - #RACMO outputs   
           - from IMAU Melchior van Wessem and Michiel van der Brooke
