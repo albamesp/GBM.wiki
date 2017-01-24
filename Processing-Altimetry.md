@@ -12,25 +12,7 @@ Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (T
 ### Antarctica data
 The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Antarctica.txt".
 
-processout(:,1)= x coordinate in km in stereographic polar projection (EPSG 3031 http://nsidc.org/data/atlas/epsg_3031.html)
-
-processout(:,2)= y coordinate in km
-
-processout(:,3)= mean elevation, m
-
-processout(:,4)= dh/dt, m/year
-
-processout(:,5)= slope in x direction, m/km
-
-processout(:,6)= slope in y direction, m/km
-
-processout(:,7)= number of raw measurements used
-
-processout(:,8)= variance of the raw elevations
-
-processout(:,9)= variance of the residuals
-
-processout(:,10)=track number (from 1 to 1002)
+**_processout_** = contains x y coordinates in km in stereographic polar projection (EPSG 3031 http://nsidc.org/data/atlas/epsg_3031.html), mean elevation (m),  dh/dt (m/year), slope in x and y directions (m/km), variance of elevation and residual and track numbers.
 
 **_resretrend_** contains the time series corresponding to locations given in processout(:,1:2). Each line is a different location, each column is a cycle. Column 1 is cycle 9, column 2 is cycle 10 and so on. I also provide the dates for each point in "datesapprox" which I reestimated based on the track number and cycle number. These dates are accurate to within ~1 h (half an orbit).
 
@@ -38,14 +20,9 @@ processout(:,10)=track number (from 1 to 1002)
 
 **_stdestim_** contains an estimation of the stdandard deviation of the fitted parameters, as given by the lscov matlab function.
 
-stdestim(:,1)= std of elevation, m
+**Software:**
 
-stdestim(:,2)= std of x slope, m/km
-
-stdestim(:,3)= std of y slope, m/km
-
-stdestim(:,4)= std dh/dt, m/year
-
+- There are two **matlab **files called writeout_envitimes.m and writeout_envivars.m that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
 
 ### Greeland data
 The original dataset comes as a Matlab file (Greenland_relocated.mat). I estimated the dates and stored them in approxdates.mat. I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Greenland.txt".
