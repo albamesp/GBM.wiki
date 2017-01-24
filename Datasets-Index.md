@@ -35,13 +35,16 @@
  
          Software to estimate annual trends
 
-- #RACMO   
+- #RACMO outputs   
           - from IMAU Melchior van Wessem and Michiel van der Brooke
           - versions RACMO2.3 and RACMO2.4  
           - temporal coverage: 1979-2013
           - spatial coverage: AIS  
 
-- #GIA Models only for AIS
+        Software to estimate SMB anomalies
+
+- #GIA model outputs 
+          - spatial coverage: AIS  
           - Riva 2009
           - AGE1b
           - Gunter 2013
