@@ -1,10 +1,6 @@
-# ICESat
-
-
-# Envisat
 Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (Toulouse). 
 
-### AIS data
+## AIS data
 The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Antarctica.txt".
 
 **_processout_** contains x y coordinates in km in stereographic polar projection, mean elevation (m),  dh/dt (m/year), slope in x and y directions (m/km), variance of elevation and residual and track numbers.
@@ -15,7 +11,7 @@ The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce 
 
 **_stdestim_** contains an estimation of the stdandard deviation of the fitted parameters, as given by the lscov matlab function.
 
-### GRIS data
+## GRIS data
 The original dataset comes as a Matlab file (Greenland_relocated.mat). I estimated the dates and stored them in approxdates.mat. I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Greenland.txt".
 
 Time series relocated to the point of closest approach using the GIMP 90 m DEM (variables relocx, relocy)
@@ -46,6 +42,6 @@ Calculate trends: calctrend=1
 
 
 
-# Cryosat2
+
 
 
