@@ -23,6 +23,7 @@ Variable **_stocknvgro_** contains the main outputs from the processing (similar
 
 **_stockresretrendnvgro_** contains the time series. The time series are the residuals from the least square fit to which  the temporal trend is re-added (hence the name "retrend"). This makes them times series corrected of topography variation (second order, including curvature) and radiometric effects (BSC, TES and LEW). Each of the 85 columns contain the data for one Envisat cycle, from cycle 9 to 93. **_approxdates_** contains the approximate dates (within one half-orbit, i.e. better than 1h) estimated from the cycle number and the track number. Knowing that cycle 9 started on August 27, 2002, that each cycle lasts exactly 35 days and that there are 1002 half-orbits per cycle, the date in days from 27/08/2002 is then 35 * (cyclenumber - 9) + 35/1002*tracknumber.
 
+
 ###**Software**:
 
 There are two **matlab **files called writeout_envitimes.m and writeout_envivars.m that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
