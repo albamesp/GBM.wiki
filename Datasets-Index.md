@@ -1,11 +1,9 @@
-          - data version:   
-          - temporal coverage:  
+          - data version:  
+          - temporal coverage:   
           - spatial coverage:  
           - contact person:   
           - Software developed:  
-          - products derived:  
-          - path to data
-
+          - products derived: 
 - #ICESat 
          ## release 33 from NSIDC  
           - data version:  release 33 Level 2 NSIDC  
@@ -13,7 +11,7 @@
           - spatial coverage:  global
           - contact person:   
           - Software developed: software calculate dh/dt and estimate annual trends (based on 3-yr moving window) + applies Centroid-Gaussian correction + ICB correction
-          - products derived: annual dhdts
+          - products derived: annual trends of elevation changes (2003-2009)
          
        
          ## release 34 NSIDC  
@@ -25,12 +23,12 @@
           - products derived:  
 
 - #Envisat 
-          - data version: XXX  elevation and time series of elevation changes
+          - data version: Along-track processing (Flament and Rémy, 2012) of elevation changes
           - temporal coverage: 09/2002 - 10/2010
           - spatial coverage: AIS and GRIS 
           - contact person:  Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
-          - Software developed: Software to estimate annual trends 
-          - products derived: annual trends of elevation changes 
+          - Software developed: Software to estimate annual trends (based on 3-yr moving window) 
+          - products derived: annual trends of elevation changes (2003-2009)
 
 - #Cryosat2
           - data version: TFRMA filter   
@@ -38,7 +36,7 @@
           - spatial coverage: AIS 
           - contact person: Veit Helm and Bert Wouters  
           - Software developed:  
-          - products derived: 
+          - products derived: annual trends of elevation changes (2010-2013) 
 
 - #GRACE   
           ## RL01
@@ -68,12 +66,13 @@
      
 
 - #RACMO outputs   
-          - from IMAU Melchior van Wessem and Michiel van der Brooke
-          - versions RACMO2.3 and RACMO2.4  
-          - temporal coverage: 1979-2013
+          - data version: RACMO2\ANT, RACMO2.3, RACMO 2.4(unreleased) 
+          - temporal coverage: 1979-2009 and 1979-2015 (latest versions)  
           - spatial coverage: AIS  
-
-        Software to estimate SMB anomalies
+          - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
+          - Software developed: Software to estimate SMB anomalies
+          - products derived: annual SMB anomalies (2003-2013)
+                 
 
 - #GIA model outputs 
           - spatial coverage: AIS  
