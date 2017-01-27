@@ -1,8 +1,7 @@
 # Raw data
 Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (Toulouse).  Raw data is contained as 2 Matlab variables  (Envisat_AIS.mat and Greenland_relocated.mat). 
-Data can be located in the GlobalMass Folder (RDSF) Z:\Data-Bris\WP4-LandIce\Datasets\Envisat\"Greenland"_OR_"Antarctica"\ 
-
-The processed trends are in the \out\ folder within each of the previous directories.
+Data is located at Z:\Data-Bris\WP4-LandIce\Datasets\Envisat\"Greenland"_OR_"Antarctica"\ (the GlobalMass folder in RDSF). 
+The processed annual trends are in the \out\ folder within each of the previous directories.
 
 ## AIS data
 The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Antarctica.txt".
@@ -29,9 +28,9 @@ Variable **_stocknvgro_** contains the main outputs from the processing (similar
 
 
 #**Software**:
-There are two **matlab **files called writeout_envitimes.m and writeout_envivars.m that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
+There are two **matlab** files called **_writeout_envitimes.m_** and **_writeout_envivars.m_** that read in and write the main outputs, formatting them to the right format to process annual trends in idl.
 
-These are then read into IDL with the script regina_envisat_trends_mit_quadrat_full_mod.pro.
+These are then read into IDL with the script **_regina_envisat_trends_mit_quadrat_full_mod.pro_**.
 This is a script I have used for different projects (RATES and REGINA). 
 To estimate annual trends from a 3-year moving window you need to set up the following parameters:
 
@@ -45,8 +44,7 @@ New output  format : oldout =0; newout=1
 
 Calculate trends: calctrend=1
 
-Additionally, you need to set up the number of points contained in the initial file (which differs between GRIS and AIS) and the domain to get the grid in the final interpolation. 
+Additionally, you need to set up the number of points contained in the initial file (which differs between GRIS and AIS) and the domain to get the grid in the final interpolation.
 
-
-
-
+#**Figures**:
+![](https://github.com/albamesp/GBM/tree/master/figures/envisat_GRIS_2006.png)
