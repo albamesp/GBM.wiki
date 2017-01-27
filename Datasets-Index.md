@@ -25,7 +25,7 @@
           - products derived: annual trends of elevation changes (2003-2009)
 
 - #Cryosat2
-          - data version: TFRMA filter   
+          - data version: "AWI in house" ESA Level 1b + TFRMA filter   
           - temporal coverage: 07/2010 - 06/2015
           - spatial coverage: AIS 
           - contact person: Veit Helm and Bert Wouters  
