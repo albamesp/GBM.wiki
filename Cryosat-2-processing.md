@@ -13,7 +13,7 @@ Since the accelerations are quite noisy, we only use them for gridpoints where `
 
 
 #Software
-The **_read_nc.m_** file read the nc files and saves them as .mat variables
+**_read_nc.m_** file read the .nc files and saves them as .mat variables
 
 **_CS2_combination.m_** applies different criteria to apply (or not to) acceleration to the trends 
 
