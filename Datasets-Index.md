@@ -1,9 +1,3 @@
-          - data version:  
-          - temporal coverage:   
-          - spatial coverage:  
-          - contact person:   
-          - Software developed:  
-          - products derived: 
 - #ICESat 
          ## release 33 from NSIDC  
           - data version:  release 33 Level 2 NSIDC  
