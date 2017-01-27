@@ -22,11 +22,13 @@ h=a0+trend*t+acc*t^2+surface_fit
 
 - ```R2_acc > R2_no_acc```
 
-- the acceleration is significant ``` (abs(Acc) >  2*Se_Acc)```
-
 If the criteria is not met, only the linear 3-year trend is used. 
 
 **_write_file.m_** will save the data in the right format to be assimilated by the framework
+
+#Figures
+
+[CS2 mask for accelerations](https://github.com/albamesp/GBM/tree/master/figures/AIS_CS2_mask.png)
 
 
 
