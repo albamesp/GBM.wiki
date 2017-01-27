@@ -15,7 +15,10 @@ h=a0+trend*t+acc*t^2+surface_fit
 #Software
 **_read_nc.m_** file read the .nc files and saves them as .mat variables
 
-**_CS2_combination.m_** applies different criteria to apply (or not to) acceleration to the trends. We only add the acceleration term for gridpoints where: 
+**_CS2_combination.m_** applies different criteria to apply (or not to) acceleration to the trends and saves the trends in the right format to be assimilated by the framework.
+
+ We only add the acceleration term for gridpoints where: 
+
 - surface horizontal velocities are above 25 m/yr 
 
 -  the rate of heigh change is larger than 2 sigma the SMB driven elevation changes from RACMO.  
@@ -24,7 +27,7 @@ h=a0+trend*t+acc*t^2+surface_fit
 
 If the criteria is not met, only the linear 3-year trend is used. 
 
-**_write_file.m_** will save the data in the right format to be assimilated by the framework
+ 
 
 #Figures
 
