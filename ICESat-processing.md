@@ -22,8 +22,11 @@ The script to calculate dh/dts is called **icesatprocessing_newICB_acc.pro**, it
 
 Everything is commented in some detail but just to give you an overview:
 
-First, the program goes through all the files and determines a pointmask. This will save time & memory later. The point mask is stored in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\_** named **ICESat_"Antarctica-OR-Greenland"-pointmask.sav** This takes a while so once you have the pointmask, you can switch is off by setting the flag **newproc=0**.
-Then, the data is gridded into a 1km resolution and only cells with more than 10 footprints are used.
+First, the program goes through all the files and determines a pointmask. This will save time & memory later.
+
+The point mask is stored in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\_** named **ICESat_"Antarctica-OR-Greenland"-pointmask.sav**. This takes a while so once you have the pointmask, you can switch is off by setting the flag **newproc=0**.
+
+Then, the data is gridded into a 1km resolution and only cells with more than 10 footprints are used (but once in the framework, it is downscaled to 10k res).
 Again, this only needs to be done once and you can switch it off by setting **newmask=0**.
 
 Now, the actual dh/dt processing starts.
