@@ -60,19 +60,19 @@
      
 
 - #RACMO outputs   
-          - data version: RACMO2\ANT, RACMO2.3, RACMO 2.4(unreleased) 
-          - temporal coverage: 1979-2009 and 1979-2015 (latest versions)  
+          - data version: RACMO27\ANT, RACMO2.3, RACMO 2.4(unreleased) 
+          - temporal coverage: 1979-2010, 1979-2013, 1979-2015 
           - spatial coverage: AIS  
           - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
           - Software developed: Software to estimate SMB anomalies
           - products derived: annual SMB anomalies (2003-2013)
 
 - #Firn model outputs   
-          - data version:  
-          - temporal coverage: 1979-2009  
+          - data version: FM_ANT3K27_1979-2011.nc
+          - temporal coverage: 1979-2011  
           - spatial coverage: AIS  
-          - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
-          - Software developed: Software to estimate SMB anomalies
+          - contact person: S. Ligtenberg  
+          - Software developed: Software to estimate firn anomalies
           - products derived: annual firn anomalies (2003-2009)
                  
 
