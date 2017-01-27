@@ -9,13 +9,22 @@ The acceleration is defined as:
 h=a0+trend*t+acc*t^2+surface_fit
 ```
 
-Since the accelerations are quite noisy, we only use them for gridpoints where ```R2_acc > R2_no_acc``` and where the acceleration is significant ``` (abs(Acc) >  2*Se_Acc)```. If the criteria is not met, only the linear 3-year trend is used. 
+ 
 
 
 #Software
 **_read_nc.m_** file read the .nc files and saves them as .mat variables
 
-**_CS2_combination.m_** applies different criteria to apply (or not to) acceleration to the trends 
+**_CS2_combination.m_** applies different criteria to apply (or not to) acceleration to the trends. We only add the acceleration term for gridpoints where: 
+- surface horizontal velocities are above 25 m/yr 
+
+-  the rate of heigh change is larger than 2 sigma the SMB driven elevation changes from RACMO.  
+
+- ```R2_acc > R2_no_acc```
+
+- the acceleration is significant ``` (abs(Acc) >  2*Se_Acc)```
+
+If the criteria is not met, only the linear 3-year trend is used. 
 
 **_write_file.m_** will save the data in the right format to be assimilated by the framework
 
