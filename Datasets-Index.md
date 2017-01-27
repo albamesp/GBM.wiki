@@ -66,6 +66,14 @@
           - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
           - Software developed: Software to estimate SMB anomalies
           - products derived: annual SMB anomalies (2003-2013)
+
+- #Firn model outputs   
+          - data version:  
+          - temporal coverage: 1979-2009  
+          - spatial coverage: AIS  
+          - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
+          - Software developed: Software to estimate SMB anomalies
+          - products derived: annual firn anomalies (2003-2009)
                  
 
 - #GIA model outputs 
