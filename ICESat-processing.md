@@ -39,3 +39,8 @@ If you do the annual files, you can choose between 3-year moving window or singl
 The output files have the format: x,y, dh/dt, sterr.
 
 #Figures
+For an idea of how the output trends look like see:
+
+[Greenland dh/dt in 2006](https://github.com/albamesp/GBM/tree/master/figures/icesat_GRIS_2006.png)
+
+ 
