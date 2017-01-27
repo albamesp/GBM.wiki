@@ -50,4 +50,6 @@ Additionally, you need to set up the number of points contained in the initial f
 For an idea of how the output trends look like see:
 
 [Greenland dh/dt in 2006](https://github.com/albamesp/GBM/tree/master/figures/envisat_GRIS_2006.png)
+
+[Antarctica dh/dt in 2006](https://github.com/albamesp/GBM/blob/master/figures/envisat_AIS_2006.png)
  
