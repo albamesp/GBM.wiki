@@ -84,8 +84,8 @@
           - Gunter 2013 (contact: Brian Gunter)
           - IJ05 (contact: Erik Ivins)
           - W12 and W12a (contact: Pippa Whitehouse)
-          - A 2013
-          - ICE-6G_C (VM5a)revised version (contact: D. Peltier)
+          - Global model A 2013
+          - Global model ICE-6G_C (VM5a) revised version (contact: D. Peltier)
 
 - #Elastic model 
 
