@@ -1,1 +1,94 @@
 Welcome to the wiki for the WP4 of the GlobalMass project!
+
+Datasets INDEX
+
+- #ICESat 
+         ## release 33 from NSIDC  
+          - data version:  release 33 Level 2 NSIDC  
+          - temporal coverage:  Feb 2003 - Oct 2009
+          - spatial coverage:  global
+          - contact person:   
+          - Software developed: software calculate dh/dt and estimate annual trends (based on 3-yr moving window) + applies Centroid-Gaussian correction + ICB correction
+          - products derived: annual trends of elevation changes (2003-2009)
+         
+       
+         ## release 34 NSIDC  
+          - data version:  release 34 level 2 NSIDC (includes C-G correction)
+          - temporal coverage:  02/2003 - 10/2009
+          - spatial coverage:  global
+          - contact person:   
+          - Software developed:  
+          - products derived:  
+
+- #Envisat 
+          - data version: Along-track processing (Flament and Rémy, 2012) of elevation changes
+          - temporal coverage: 09/2002 - 10/2010
+          - spatial coverage: AIS and GRIS 
+          - contact person:  Thomas Flament and Frédérique Rémy from LEGOS (Toulouse)
+          - Software developed: Software to estimate annual trends (based on 3-yr moving window) 
+          - products derived: annual trends of elevation changes (2003-2009)
+
+- #Cryosat2
+          - data version: "AWI in house" ESA Level 1b + TFRMA filter   
+          - temporal coverage: 07/2010 - 06/2015
+          - spatial coverage: AIS 
+          - contact person: Veit Helm and Bert Wouters  
+          - Software developed:  
+          - products derived: annual trends of elevation changes (2010-2013) 
+
+- #GRACE   
+          ## RL01
+          - data version: RL01  
+          - temporal coverage: 2003-2009 
+          - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
+
+          ## RL02v13
+          - data version: RL02v13
+          - temporal coverage: 2003-2013 
+          - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
+
+          ## RL02v15
+          - data version: RL02v15
+          - temporal coverage: 2003-2015 
+          - spatial coverage: AIS 
+          - contact person:   Scott Luthcke (from Goddard space flight center)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: 
+ 
+     
+
+- #RACMO outputs   
+          - data version: RACMO27\ANT, RACMO2.3, RACMO 2.4(unreleased) 
+          - temporal coverage: 1979-2010, 1979-2013, 1979-2015 
+          - spatial coverage: AIS  
+          - contact person: Melchior van Wessem and Michiel van der Brooke (IMAU)   
+          - Software developed: Software to estimate SMB anomalies
+          - products derived: annual SMB anomalies (2003-2013)
+
+- #Firn model outputs   
+          - data version: FM_ANT3K27_1979-2011.nc
+          - temporal coverage: 1979-2011  
+          - spatial coverage: AIS  
+          - contact person: S. Ligtenberg  
+          - Software developed: Software to estimate firn anomalies
+          - products derived: annual firn anomalies (2003-2009)
+                 
+
+- #GIA model outputs 
+          - spatial coverage: AIS  
+          - Riva 2009 (contact: Riccardo Riva)
+          - AGE1b (contact: Ingo Sasgen)
+          - Regina (contact: Ingo Sasgen)
+          - Gunter 2013 (contact: Brian Gunter)
+          - IJ05 (contact: Erik Ivins)
+          - W12 and W12a (contact: Pippa Whitehouse)
+          - Global model A 2013
+          - Global model ICE-6G_C (VM5a) revised version (contact: D. Peltier)
+
+- #Elastic model 
