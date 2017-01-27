@@ -15,16 +15,16 @@ If you use a new release, follow the instructions given in the subset_icesat.pro
 3) Run subset_icesat.pro to cul the data using quality checks from Ben Smiths 2005 paper.
 
 ## Calculating annual trends
-Data is located in Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\"Antarctica-OR-Greenland"\
+Data is located in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\"Antarctica-OR-Greenland"\_**
 The filenames end in *.OUT.
 
 The script to calculate dh/dts is called **icesatprocessing_newICB_acc.pro**, it’s in the same place.
 
 Everything is commented in some detail but just to give you an overview:
 
-First, the program goes through all the files and determines a pointmask. This will save time & memory later. The point mask is stored in Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\ ICESat_"Antarctica-OR-Greenland"-pointmask.sav. This takes a while so once you have the pointmask, you can switch is off by setting the flag newproc =0.
+First, the program goes through all the files and determines a pointmask. This will save time & memory later. The point mask is stored in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\_** named **ICESat_"Antarctica-OR-Greenland"-pointmask.sav** This takes a while so once you have the pointmask, you can switch is off by setting the flag **newproc=0**.
 Then, the data is gridded into a 1km resolution and only cells with more than 10 footprints are used.
-Again, this only needs to be done once and you can switch it off by setting newmask=0.
+Again, this only needs to be done once and you can switch it off by setting **newmask=0**.
 
 
 #Figures
