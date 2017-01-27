@@ -18,7 +18,7 @@ If you use a new release, follow the instructions given in the subset_icesat.pro
 Data is located in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\"Antarctica-OR-Greenland"\_**
 The filenames end in *.OUT.
 
-The script to calculate dh/dts is called **icesatprocessing_newICB_acc.pro**, it’s in the same place.
+The script to calculate dh/dts is called **icesatprocessing_newICB_acc.pro**, it’s in the same place. Again, it has been also for different projects, so it contains different parameters that can be turned on/off to set it up.
 
 Everything is commented in some detail but just to give you an overview:
 
@@ -26,5 +26,13 @@ First, the program goes through all the files and determines a pointmask. This w
 Then, the data is gridded into a 1km resolution and only cells with more than 10 footprints are used.
 Again, this only needs to be done once and you can switch it off by setting **newmask=0**.
 
+Now, the actual dh/dt processing starts.
+
+ICB correction can be switched on and off (**flag ICB**).
+
+The dh/dts are determined for a short (2003-2006), long (2003-2009) and annual periods. Make sure to **adjust the time range** (the time the tracks will have to span) if you switch from annual to long and back. For the long period, I have put in a quadratic term that can be co-estimated. This can also be used for the annual files if you want.
+If you do the annual files, you can choose between 3-year moving window (used for the RATES project) or single year trends.
+
+The output files have the format: x,y, dh/dt, sterr.
 
 #Figures
