@@ -1,7 +1,8 @@
 # Raw data
 Envisat data was provided by Thomas Flament and Frédérique Rémy from LEGOS (Toulouse).  Raw data is contained as 2 Matlab variables  (Envisat_AIS.mat and Greenland_relocated.mat). 
-Data is located at Z:\Data-Bris\WP4-LandIce\Datasets\Envisat\"Greenland"_OR_"Antarctica"\ (the GlobalMass folder in RDSF). 
-The processed annual trends are in the \out\ folder within each of the previous directories.
+
+Data is located at **_Z:\Data-Bris\WP4-LandIce\Datasets\Envisat\"Greenland"-OR-"Antarctica"\_** (the GlobalMass folder in RDSF). 
+The processed annual trends are in the **_\out\_** folder within each of the previous directories.
 
 ## AIS data
 The original dataset comes as a Matlab file (Envisat_AIS.mat). I will introduce here the most relevant variables. A full description of the datasets is in "readme_Envisat_Antarctica.txt".
