@@ -33,8 +33,8 @@ Now, the actual dh/dt processing starts.
 
 ICB correction can be switched on and off (**flag ICB**).
 
-The dh/dts are determined for a short (2003-2006), long (2003-2009) and annual periods. Make sure to **adjust the time range** (the time the tracks will have to span) if you switch from annual to long and back. For the long period, I have put in a quadratic term that can be co-estimated. This can also be used for the annual files if you want.
-If you do the annual files, you can choose between 3-year moving window (used for the RATES project) or single year trends.
+The dh/dts are determined for a "short" (2003-2006), "long" (2003-2009) and "annual" periods. Make sure to adjust the time range the time the tracks will have to span) if you switch from annual to long and back. For the long period, I have put in a quadratic term that can be co-estimated. This can also be used for the annual files if you want.
+If you do the annual files, you can choose between 3-year moving window or single year trends. For the RATES project we used 3-yr moving window with the flags **dot_trend=0** and **annual=1**
 
 The output files have the format: x,y, dh/dt, sterr.
 
