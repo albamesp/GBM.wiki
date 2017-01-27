@@ -47,5 +47,5 @@ Calculate trends: calctrend=1
 Additionally, you need to set up the number of points contained in the initial file (which differs between GRIS and AIS) and the domain to get the grid in the final interpolation.
 
 #**Figures**:
-![Alt attribute text Here](https://github.com/albamesp/GBM/tree/master/figures/envisat_GRIS_2006.png)
+![GRIS dh/dt from Envisat in 2006](https://github.com/albamesp/GBM/tree/master/figures/envisat_GRIS_2006.png)
  
