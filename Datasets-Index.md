@@ -79,7 +79,7 @@
           - A 2013
           - ICE-6G_C (VM5a)revised version (contact: D. Peltier)
 
-- #Elastic - model from D. Melini
+- #Elastic model 
 
      
 
