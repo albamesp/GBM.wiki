@@ -43,25 +43,48 @@ Datasets INDEX
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
-          - products derived: 
+          - products derived: Annual mass trends
 
           ## RL02v13
           - data version: RL02v13
-          - temporal coverage: 2003-2013 
+          - temporal coverage: 2003-2013 monthly solutions
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
-          - products derived: 
+          - products derived: Annual mass trends
 
           ## RL02v15
-          - data version: RL02v15
-          - temporal coverage: 2003-2015 
+          - data version: RL02v15 with wiener filter
+          - temporal coverage: 2003-2015 monthly solutions
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
-          - products derived: 
+          - products derived: Annual mass trends
+
+          ## AM15
+          - data version: as in Andrews et al. (2015) Geophys. J. Int.
+          - temporal coverage: 2003-2015 monthly and 10-day solutions
+          - spatial coverage: AIS 
+          - contact person:   Philip Moore (from NewCastle University)
+          - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
+          - products derived: Annual mass trends
  
-     
+- #GPS  
+         ## Petrie
+          - data version:   
+          - temporal coverage:  
+          - spatial coverage: AIS (only located on rock)  
+          - contact person: Liz Petrie  
+          - Software developed: Software to estimate SMB anomalies
+          - products derived: annual SMB anomalies (2003-2013)   
+
+          ## King
+          - data version:   
+          - temporal coverage:  
+          - spatial coverage: AIS (only located on rock)  
+          - contact person: Matt King  
+          - Software developed: Software to estimate SMB anomalies
+          - products derived: annual SMB anomalies (2003-2013)           
 
 - #RACMO outputs   
           - data version: RACMO27\ANT, RACMO2.3, RACMO 2.4(unreleased) 
