@@ -1,3 +1,5 @@
+#Raw data
+
 The mascon solutions over AIS were provided by Stuart Andrews (ex-University of Newcastle). They are monthly and 10-day solutions based on Level 1B GRACE data for 2003-2013.
 
 Data and software to process the annual trends can be found in the following RDSF directory ** Z:\Data-Bris\WP4-LandIce\Datasets\GRACE-Newcastle**
@@ -14,5 +16,6 @@ for more details about the processing see Andrews et al. (2015) Geophys. JInt. M
 
 The solutions are provided on a 1 degree by 1 degree grid.
 
-We regrid to match with Scott Luthcke's mascons and reproject to polar stereographic using the script **setdata.m**
+#Software
+We regrid the raw data to match Scott Luthcke's mascons and reproject to polar stereographic using the script **setdata.m**
 To estimate the linear trends we run the code **trends_linearseasonal_gracephil_0313-polifit.m**. This also applies a seasonal correction to the data and writes the output with the appropriate format to be loaded into the framework.
