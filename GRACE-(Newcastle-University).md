@@ -18,4 +18,12 @@ The solutions are provided on a 1 degree by 1 degree grid.
 
 #Software
 We regrid the raw data to match Scott Luthcke's mascons and reproject to polar stereographic using the script **setdata.m**
+
 To estimate the linear trends we run the code **trends_linearseasonal_gracephil_0313-polifit.m**. This also applies a seasonal correction to the data and writes the output with the appropriate format to be loaded into the framework.
+
+#**Figures**:
+For an idea of how the output trends look like see:
+
+[Annual mass trends](https://github.com/albamesp/GBM/tree/master/figures/GRACE-NC-annual.pdf)
+.png)
+
