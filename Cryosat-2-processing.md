@@ -1,5 +1,9 @@
 #Raw Data
-The elevation rates for July 2010 to April 2014 are located in **_Z:\Data-Bris\WP4-LandIce\Datasets\Cryosat2_**. These were provided by Bert Wouters for 2010-2013 using the method described in Wouters et al (2015).  They are based on Cryosat-2 level 2 data, processed as described in detail in Helm et al. (2014). 
+The elevation rates for July 2010 to April 2014 are located in 
+```
+            Z:\Data-Bris\WP4-LandIce\Datasets\Cryosat2
+```
+These were provided by Bert Wouters for 2010-2013 using the method described in Wouters et al (2015).  They are based on Cryosat-2 level 2 data, processed as described in detail in Helm et al. (2014). 
 
 The files "AIS10_opt5... .nc" contain the data for the fit with a simple trend, "AIS10_opt6... .nc" uses a fit with acceleration. Both data sets have the R2-adjusted included. 
 
