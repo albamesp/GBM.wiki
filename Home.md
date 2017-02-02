@@ -1,6 +1,7 @@
 Welcome to the wiki for the WP4 of the GlobalMass project!
 
-Datasets INDEX
+Datasets index. 
+*Not public dataset. Responsible persons should be contacted before using the data.
 
 - #ICESat 
          ## release 33 from NSIDC  
@@ -20,7 +21,7 @@ Datasets INDEX
           - Software developed:  
           - products derived:  
 
-- #Envisat 
+- #Envisat *
           - data version: Along-track processing (Flament and Rémy, 2012) of elevation changes
           - temporal coverage: 09/2002 - 10/2010
           - spatial coverage: AIS and GRIS 
@@ -28,7 +29,7 @@ Datasets INDEX
           - Software developed: Software to estimate annual trends (based on 3-yr moving window) 
           - products derived: annual trends of elevation changes (2003-2009)
 
-- #Cryosat2
+- #Cryosat2 *
           - data version: "AWI in house" ESA Level 1b + TFRMA filter   
           - temporal coverage: 07/2010 - 06/2015
           - spatial coverage: AIS 
@@ -61,30 +62,30 @@ Datasets INDEX
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
           - products derived: Annual mass trends
 
-          ## AM15
+          ## AM15 *
           - data version: as in Andrews et al. (2015) Geophys. J. Int.
           - temporal coverage: 2003-2015 monthly and 10-day solutions
           - spatial coverage: AIS 
-          - contact person:   Philip Moore (from NewCastle University)
+          - contact person:   Philip Moore (NewCastle University)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
           - products derived: Annual mass trends
  
 - #GPS  
-         ## Petrie
+         ## Petrie *
           - data version:   
           - temporal coverage:  
           - spatial coverage: AIS (only located on rock)  
           - contact person: Liz Petrie  
-          - Software developed: Software to estimate SMB anomalies
-          - products derived: annual SMB anomalies (2003-2013)   
+          - Software developed:  
+          - products derived: 
 
-          ## King
-          - data version:   
-          - temporal coverage:  
+          ## King *
+          - data version: compiled from public archives (international GNSS Service and UNAVCO) 
+          - temporal coverage: 2009-2014  
           - spatial coverage: AIS (only located on rock)  
-          - contact person: Matt King  
-          - Software developed: Software to estimate SMB anomalies
-          - products derived: annual SMB anomalies (2003-2013)           
+          - contact person: Matt King (Univ. Tasmania)  
+          - Software developed: -- 
+          - products derived: bedrock vertical velocities, trend 2009-2014 (see Martin-Español et al. 2016b for details)          
 
 - #RACMO outputs   
           - data version: RACMO27\ANT, RACMO2.3, RACMO 2.4(unreleased) 
