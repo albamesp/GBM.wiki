@@ -1,3 +1,5 @@
+(this has been all inherited from previous postdocs)
+
 #Raw data
 We are using GPS from Newcastle, the person responsible is Liz Petrie (now at Glasgow).
 We treat stations differently depending on the data quality.
@@ -13,8 +15,9 @@ http://andrewzm.wordpress.com/2013/12/12/estimating-yearly-trends-with-an-em-alg
 #Software 
 
 To run this algorithm use the script given in 
-/home/glacio/ggnws/GPS_Alba/GPS_ATM/ATM/atmosphere-downloads/R_processing
-
+```
+Z:\Data-Bris\WP4-LandIce\Datasets\GPS-newcastle\GPS_ATM\ATM\atmosphere-downloads\R_processing
+```
 The script **all_stations_piecewise.sh** reads the station names and lat/lon from the file 
 
        site_lat_lon_elastic_2013-08-06.txt
@@ -40,7 +43,9 @@ You will also need to check if what you see makes sense, so it’s a good way to
 You can use the script **plot_GPS_stations_with_labels.r** as a basis for that.
 
 The stations with only one linear trend (not annual) are in 
-/home/glacio/ggnws/GPS_Alba/GPS_onetrend/RATES_seriestrendserrs2014-04-14/
+```
+Z:\Data-Bris\WP4-LandIce\Datasets\GPS-newcastle\GPS_onetrend\RATES_seriestrendserrs2014-04-14
+```
 in the file 
          finalrateserrscoords.txt
 
