@@ -46,7 +46,7 @@ This is the new release 2 mascon product (RL02) which differs from the previous 
 
 ##RL02v15
 
-The data has two time series provided for each mascon, where one is the Wiener filtered solution and the other is the EEMD filtered where the sub-annual components have been removed. This is described in the pdf that can be found in the RLC02v15 folder.
+The data has two time series provided for each mascon, where one is the Wiener filtered solution and the other is the EEMD filtered where the sub-annual components have been removed. This is described in the pdf that can be found in the RL02v15 folder.
 
 The version used for the final RATES paper (Martin-Español et al (2016a)) is RL02v15 with EEMD filter.
 
