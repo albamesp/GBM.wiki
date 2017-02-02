@@ -2,7 +2,10 @@
 
 The mascon solutions over AIS were provided by Stuart Andrews (ex-University of Newcastle). They are monthly and 10-day solutions based on Level 1B GRACE data for 2003-2013.
 
-Data and software to process the annual trends can be found in the following RDSF directory **Z:\Data-Bris\WP4-LandIce\Datasets\GRACE-Newcastle**
+Data and software to process the annual trends can be found in the following RDSF directory 
+```
+Z:\Data-Bris\WP4-LandIce\Datasets\GRACE-Newcastle
+```
 
 The monthly mascon solutions are named by year and month. The 10 day solutions are also named by the year and month, followed by the modified Julian date of the centre day of the solution. The month of the 10 day solution is assigned by the month in which the centre day of the solution falls.
  
