@@ -63,7 +63,7 @@ Datasets index.
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
           - products derived: Annual mass trends
 
-          ## AM15 *
+          ## Newcastle Univ (S.Andrews and P.Moore) *
           - data version: as in Andrews et al. (2015) Geophys. J. Int.
           - temporal coverage: 2003-2015 monthly and 10-day solutions
           - spatial coverage: AIS 
