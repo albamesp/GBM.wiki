@@ -7,3 +7,6 @@ These solution have
 3)      Provided solutions for Jan 2003 to December 2013     
  
 The solutions are provided on a 1 degree by 1 degree grid.
+
+We regrid to match with Scott Luthcke's mascons and reproject to polar stereographic using the script **setdata.m**
+To estimate the linear trends we run the code **trends_linearseasonal_gracephil_0313-polifit.m**. This also applies a seasonal correction to the data and writes the output with the appropriate format to be loaded into the framework.
