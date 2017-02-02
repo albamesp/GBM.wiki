@@ -72,11 +72,11 @@ Datasets index.
           - products derived: Annual mass trends
  
 - #GPS  
-         ## Petrie *
+         ## NewCastle*
           - data version: --  
           - temporal coverage:  1995-2013.7
           - spatial coverage: AIS (only located on rock)  
-          - contact person: Liz Petrie  
+          - contact person: Liz Petrie (now in Glasgow) 
           - Software developed: estimating annual trends from time series of vertical velocites 
           - products derived: bedrock vertical velocities, annual trend 2003-2009
 
