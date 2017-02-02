@@ -1,6 +1,7 @@
 Welcome to the wiki for the WP4 of the GlobalMass project!
 
 Datasets index. 
+
 *Not public dataset. Responsible persons should be contacted before using the data.
 
 - #ICESat 
@@ -72,12 +73,12 @@ Datasets index.
  
 - #GPS  
          ## Petrie *
-          - data version:   
-          - temporal coverage:  
+          - data version: --  
+          - temporal coverage:  1995-2013.7
           - spatial coverage: AIS (only located on rock)  
           - contact person: Liz Petrie  
-          - Software developed:  
-          - products derived: 
+          - Software developed: estimating annual trends from time series of vertical velocites 
+          - products derived: bedrock vertical velocities, annual trend 2003-2009
 
           ## King *
           - data version: compiled from public archives (international GNSS Service and UNAVCO) 
