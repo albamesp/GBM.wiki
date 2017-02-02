@@ -41,7 +41,7 @@ Datasets index.
 - #GRACE   
           ## RL01
           - data version: RL01  
-          - temporal coverage: 2003-2009 
+          - temporal coverage: 01/2003- 11/2010
           - spatial coverage: AIS 
           - contact person:   Scott Luthcke (from Goddard space flight center)
           - Software developed: Software to estimate annual trends, software for merging mascons into lower resolution  (uncorrelated)  
