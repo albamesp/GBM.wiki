@@ -42,7 +42,7 @@ This is the new release 2 mascon product (RL02) which differs from the previous 
 
 6) Contains filtered mascon values, these are the mascon solutions optimally de-noised (those to use).
 
- ##RL02v15
+##RL02v15
 
 The data has two time series provided for each mascon, where one is the Wiener filtered solution and the other is the EEMD filtered where the sub-annual components have been removed. This is described in the attached document.
 
@@ -62,10 +62,7 @@ For the earlier versions we have two data sets, one with the high/low elevation 
  
 4)	In IDL, run the script **readmascons_newrl_2014_noseasonal.pro**. This reads in the mascons, reprojects them to polar stereographic, and determines coordinates of the corners of the polygon encompassing each mascon. This is an important step as the polar stereographic projection is not area conserving. The output of the script is a locations file which tells you the number and coordinates of each mascon. Test plots help you check that all mascons are in the right place and the polygons actually surround them. 
 
-5a)	The trend calculations and the seasonal correction is done in R – the script is called **mascontrends.r** (This script need the Islands and coastlines for plotting).  It reads in the locations file and the time series file, then does the deseasoning, calculates the annual trends, writes the data into files and plots the annual trend maps. You can switch the seasonal correction on or off by setting the “corrseasonal” flag to 1 or 0. 
-
-
-5b)   For the latest solutions extending the time series up to 2014, an additional seasonal correction was developed.
+5a)	The trend calculations and the seasonal correction is done in R – the script is called **trends_linearseasonal_grace2_linearmodel.m** (This script need the Islands and coastlines for plotting).  It reads in the locations file and the time series file, then does the deseasoning, calculates the annual trends, writes the data into files and plots the annual trend maps. 
 
 NOTE that the latest version RL02v15 contains one set of mascons with an EEMD filter to remove the subannual cycles, therefore no extra seasonal correction need to be applied (this is the one used in the paper). 
 
