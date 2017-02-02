@@ -64,7 +64,7 @@ For the earlier versions we have two data sets, one with the high/low elevation 
  
 4)	In IDL, run the script **readmascons_newrl_2014_noseasonal.pro**. This reads in the mascons, reprojects them to polar stereographic, and determines coordinates of the corners of the polygon encompassing each mascon. This is an important step as the polar stereographic projection is not area conserving. The output of the script is a locations file which tells you the number and coordinates of each mascon. Test plots help you check that all mascons are in the right place and the polygons actually surround them. 
 
-5)	The trend calculations and the seasonal correction is done in R – the script is called **trends_linearseasonal_grace2_linearmodel.m** (This script need the Islands and coastlines for plotting).  It reads in the locations file and the time series file, then does the deseasoning, calculates the annual trends, writes the data into files and plots the annual trend maps. 
+5)	The trend calculations and the seasonal correction is done in Matlab – the script is called **trends_linearseasonal_grace2_linearmodel.m** (This script need the Islands and coastlines for plotting).  It reads in the locations file and the time series file, then does the deseasoning, calculates the annual trends, writes the data into files and plots the annual trend maps. 
 
 NOTE that the latest version RL02v15 contains one set of mascons with an EEMD filter to remove the subannual cycles, therefore no extra seasonal correction need to be applied (this is the one used in the paper). 
 
