@@ -1,7 +1,10 @@
 #Raw data
 We are using release 33(sometimes called 633) ICESat data from NSIDC. We have applied the following corrections to the raw data: Centroid-Gaussian correction and ICB correction (Hofton et al. 2013).
 
-There is a newer release (634) which includes the C-G correction. I have downloaded it (following instructions given below) BUT NOT USED in the papers. It can be found at **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT634\_**
+There is a newer release (634) which includes the C-G correction. I have downloaded it (following instructions given below) BUT NOT USED in the papers. It can be found at
+```
+Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT634\
+```
 
 #Software
 
