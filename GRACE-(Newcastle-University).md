@@ -24,6 +24,4 @@ To estimate the linear trends we run the code **trends_linearseasonal_gracephil_
 #**Figures**:
 For an idea of how the output trends look like see:
 
-[Annual mass trends](https://github.com/albamesp/GBM/tree/master/figures/GRACE-NC-annual.pdf)
-.png)
-
+[Annual mass trends](https://github.com/albamesp/GBM/tree/master/figures/GRACE-NC-annual.pdf) 
