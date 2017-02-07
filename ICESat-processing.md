@@ -44,6 +44,7 @@ The output files have the format: x,y, dh/dt, sterr.
 #Figures
 For an idea of how the output trends look like see:
 
+[Antarctica dh/dt in 2006](https://github.com/albamesp/GBM/blob/master/figures/icesat_2006.png)
 [Greenland dh/dt in 2006](https://github.com/albamesp/GBM/tree/master/figures/icesat_GRIS_2006.png)
 
  
