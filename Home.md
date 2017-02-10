@@ -117,3 +117,18 @@ Datasets index.
           - Global model ICE-6G_C (VM5a) revised version (contact: D. Peltier)
 
 - #Elastic model 
+
+- #Surface velocities
+   ## CCI Ice Sheets - Greenland (ESA) from Sentinel-1 SAR data 
+          - temporal coverage: 2015-10-15 to 2016-10-15
+          - spatial coverage: GRIS
+          - downloaded from: http://products.esa-icesheets-cci.org/products/details/greenland_ice_velocity_map_winter_2015_2016_v1.0.zip/
+
+  ## MEASURES/NSIDCv2 
+          - temporal coverage: 2008-2009 and 2009-2010
+          - spatial coverage: GRIS
+          - contact person: Dr. Ian Joughin.  
+          - downloaded from: http://nsidc.org/data/docs/measures/nsidc-0478/
+
+   ## Antarctica
+   
