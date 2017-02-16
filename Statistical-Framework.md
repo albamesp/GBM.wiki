@@ -1,1 +1,0 @@
-This is a summary of the modifications made in the framework (from its original version on Andrew's github) at different stages and for different purposes. 
