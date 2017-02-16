@@ -117,7 +117,10 @@ Datasets index.
           - Global model ICE-6G_C (VM5a) revised version (contact: D. Peltier)
 
 - #Elastic model 
-   For a full description see \url{https://eos.org/project-updates/on-the-rebound-modeling-earths-ever-changing-shape}
+   To correct for the elastic deformation I used the Regional ElAstic Rebound calculator (REAR) available at 
+   https://github.com/danielemelini/rear
+   REAR runs on any UNIX environment with a Fortran compiler, including Windows systems running the Cygwin layer
+   A description of the model can be found https://eos.org/project-updates/on-the-rebound-modeling-earths-ever-changing-shape
 
 - #Surface velocities
    ## CCI Ice Sheets - Greenland (ESA) from Sentinel-1 SAR data 
