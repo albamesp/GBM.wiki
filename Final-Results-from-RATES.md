@@ -23,5 +23,3 @@ Data for this paper is found in
 All about the paper (summary of results, figures, etc...) can be found on 
 /projects/RATES/RATES_2012-2016/GRL_EAIS/
 
-## South Antarctic Peninsula
-ICESat-Envisat combination for the SAP (Science paper) is stored in /projects/RATES/RATES_2012-2016/SAP/
