@@ -127,8 +127,11 @@ Datasets index.
           - spatial coverage: GRIS
           - contact person: Dr. Ian Joughin.  
           - downloaded from: http://nsidc.org/data/docs/measures/nsidc-0478/
+  
+   ## Antarctica - Rignot INSAR & Bamber Balance combination
 
 - #Elastic model 
+
 
    To correct for the elastic deformation I used the Regional ElAstic Rebound calculator (REAR) available at 
    https://github.com/danielemelini/rear
