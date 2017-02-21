@@ -128,11 +128,15 @@ Datasets index.
           - contact person: Dr. Ian Joughin.  
           - downloaded from: http://nsidc.org/data/docs/measures/nsidc-0478/
   
-   ## Antarctica - Rignot INSAR & Bamber Balance combination
+   ## Antarctica - Rignot INSAR & Bamber Balance velocities
+          - data version: combination
+          - temporal coverage: 1996 - 2011 
+          - spatial coverage: AIS  
+          - contact person: Eric Rignot and Jonathan Bamber
+          - Software developed:  
+          - products derived:  
 
 - #Elastic model 
-
-
    To correct for the elastic deformation I used the Regional ElAstic Rebound calculator (REAR) available at 
    https://github.com/danielemelini/rear
 
