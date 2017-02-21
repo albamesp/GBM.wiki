@@ -129,7 +129,7 @@ Datasets index.
           - downloaded from: http://nsidc.org/data/docs/measures/nsidc-0478/
   
    ## Antarctica - Rignot INSAR & Bamber Balance velocities
-          - data version: combination
+          - data version: combination (in-house)
           - temporal coverage: 1996 - 2011 
           - spatial coverage: AIS  
           - contact person: Eric Rignot and Jonathan Bamber
