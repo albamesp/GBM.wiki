@@ -2,7 +2,7 @@
 The data is located in 
 
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\GPS-King
+projects/GlobalMass/WP4-LandIce/Datasets/GPS-King
 ```
 containing bedrock vertical velocities from a compilation of GPS stations in Antarctica (2009-2014) after removing the elastic component. Each data set uses a different surface loading to correct for the elastic
 ...250km_post2009.dat uses the mass balance output from RATES setting the minimum lengthscale for GIA to 250 km 
