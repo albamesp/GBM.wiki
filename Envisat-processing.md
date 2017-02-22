@@ -4,7 +4,7 @@ For detailed information of the along-track processing algorithm they used see F
 
 Data is located at 
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\Envisat\"Greenland-OR-Antarctica"\
+projects/GlobalMass/WP4-LandIce/Datasets/Envisat/Greenland-OR-Antarctica"/
 ```
 (the GlobalMass folder in RDSF). 
 The processed annual trends are in the **_\out\_** folder within each of the previous directories.
