@@ -133,9 +133,7 @@ Datasets index.
           - temporal coverage: 1996 - 2011 
           - spatial coverage: AIS  
           - contact person: Eric Rignot and Jonathan Bamber
-          - Software developed:  
-          - products derived:  
-
+     
 - #Elastic model 
    To correct for the elastic deformation I used the Regional ElAstic Rebound calculator (REAR) available at 
    https://github.com/danielemelini/rear
