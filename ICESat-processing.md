@@ -3,7 +3,7 @@ We are using release 33(sometimes called 633) ICESat data from NSIDC. We have ap
 
 There is a newer release (634) which includes the C-G correction. I have downloaded it (following instructions given below) BUT NOT USED in the papers. It can be found at
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT634\
+projects/GlobalMass/WP4-LandIce/Datasets/ICESAT634/
 ```
 
 #Software
@@ -18,7 +18,7 @@ If you use a new release, follow the instructions given in the subset_icesat.pro
 3) Run subset_icesat.pro to cul the data using quality checks from Ben Smiths 2005 paper.
 
 ## Calculating annual trends
-Data is located in **_Z:\Data-Bris\WP4-LandIce\Datasets\ICESAT\"Antarctica-OR-Greenland"\_**
+Data is located in **_projects/GlobalMass/WP4-LandIce/Datasets/ICESAT/"Antarctica-OR-Greenland"/_**
 The filenames end in *.OUT.
 
 The script to calculate dh/dts is called **icesatprocessing_newICB_acc.pro**, it’s in the same place. Again, it has been also for different projects, so it contains different parameters that can be turned on/off to set it up.
