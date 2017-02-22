@@ -20,6 +20,6 @@ Data for this paper is found in
 ./1.Data contains the data for the GIA solution and its uncertainty field. The readme file gives more insight about other datasets. 
 
 ## East Antarctica
-All about the paper (summary of results, figures, etc...) can be found on 
+All the figures, tables, and results of the paper can be found on 
 /projects/RATES/RATES_2012-2016/GRL_EAIS/
 
