@@ -16,7 +16,7 @@ http://andrewzm.wordpress.com/2013/12/12/estimating-yearly-trends-with-an-em-alg
 
 To run this algorithm use the script given in 
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\GPS-newcastle\GPS_ATM\ATM\atmosphere-downloads\R_processing
+projects/GlobalMass/WP4-LandIce/Datasets/GPS-newcastle/GPS_ATM/ATM/atmosphere-downloads/R_processing
 ```
 The script **all_stations_piecewise.sh** reads the station names and lat/lon from the file 
 
@@ -44,7 +44,7 @@ You can use the script **plot_GPS_stations_with_labels.r** as a basis for that.
 
 The stations with only one linear trend (not annual) are in 
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\GPS-newcastle\GPS_onetrend\RATES_seriestrendserrs2014-04-14
+projects/GlobalMass/WP4-LandIce/Datasets/GPS-newcastle/GPS_onetrend/RATES_seriestrendserrs2014-04-14
 ```
 in the file 
          finalrateserrscoords.txt
