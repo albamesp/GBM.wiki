@@ -1,6 +1,6 @@
 Data and software are located in 
 ```
-Z:\Data-Bris\WP4-LandIce\Datasets\GRACE-NASAGSFC
+projects/GlobalMass/WP4-LandIce/Datasets/GRACE-NASAGSFC
 ```
 
 #Raw Data
